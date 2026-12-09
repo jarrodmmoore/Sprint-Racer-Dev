@@ -51,7 +51,7 @@ execute if entity @s[scores={gameTime=160..}] as @e[tag=activeplayer] at @s run 
 execute as @e[type=ender_pearl] at @s if block ~ 0 ~ black_wool run kill @s
 
 #keep spectators from flying away
-execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s unless entity @e[tag=activator,type=marker,distance=..200,scores={nodeState=1..}] run function sprint_racer:spectators_keep_in_bounds
+execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s positioned ~-200 -500 ~-200 unless entity @e[tag=activator,type=marker,dx=400,dy=1000000,dz=400,scores={nodeState=1..}] at @s run function sprint_racer:spectators_keep_in_bounds
 
 #repeat a few functions in half tick speed mode is enabled
 execute if entity @s[tag=halftick,scores={gameState=3}] run function sprint_racer:game_logic/3/gl3_main_elimination_echo

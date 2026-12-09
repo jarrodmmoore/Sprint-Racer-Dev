@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:light_gray_concrete": 1,
+      "minecraft:repeating_command_block": 10,
+      "minecraft:redstone_block": 11,
+      "minecraft:snowball": 22,
+      "minecraft:command_block": 1,
+      "minecraft:carrot_on_a_stick": 27,
+      "minecraft:egg": 3,
+      "minecraft:ender_pearl": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 96,
+      "minecraft:time_since_rest": 15135,
+      "minecraft:walk_one_cm": 21599,
+      "minecraft:leave_game": 6,
+      "minecraft:damage_taken": 164,
+      "minecraft:play_time": 15135,
+      "minecraft:damage_absorbed": 40,
+      "minecraft:jump": 19,
+      "minecraft:time_since_death": 15135,
+      "minecraft:sprint_one_cm": 48887,
+      "minecraft:total_world_time": 71524,
+      "minecraft:fly_one_cm": 14400,
+      "minecraft:crouch_one_cm": 881,
+      "minecraft:sneak_time": 515
+    }
+  },
+  "DataVersion": 5136
+}

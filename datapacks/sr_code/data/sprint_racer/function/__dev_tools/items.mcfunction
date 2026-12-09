@@ -1,6 +1,6 @@
 tellraw @s ["",{text:"\nitems",color:"#005544",bold:true}]
 
-tellraw @s ["",{text:"[no1]",color:"#FF4444",bold:false,click_event:{action:"run_command",command:"/trigger tEditor set 1028"},hover_event:{action:"show_text",value:"electric snowball"}}]
+tellraw @s ["",{text:"[no1]",color:"#FF4444",bold:false,click_event:{action:"run_command",command:"/trigger tEditor set 1028"},hover_event:{action:"show_text",value:"shocking snowball"}}]
 tellraw @s ["",{text:"[no2]",color:"#FF4444",bold:false,click_event:{action:"run_command",command:"/trigger tEditor set 1029"},hover_event:{action:"show_text",value:"missile launcher"}}]
 tellraw @s ["",{text:"[no3]",color:"#FF4444",bold:false,click_event:{action:"run_command",command:"/trigger tEditor set 1030"},hover_event:{action:"show_text",value:"throwable tnt"}}]
 tellraw @s ["",{text:"[no4]",color:"#FF4444",bold:false,click_event:{action:"run_command",command:"/trigger tEditor set 1031"},hover_event:{action:"show_text",value:"knockback sword"}}]

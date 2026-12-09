@@ -21,8 +21,7 @@ tag @e[tag=w,x=1560,y=150,z=406,distance=..1,tag=return2lobby,tag=optItemsR] rem
 
 tag @e[type=armor_stand,tag=w,x=1560,y=150,z=406,distance=..1] remove taValidFinish
 
-scoreboard objectives remove dropSVoid
-scoreboard objectives add dropSVoid minecraft.dropped:minecraft.structure_void
+scoreboard players reset * dropSVoid
 
 function sprint_racer:ai/general/ai_stop_all
 kill @e[tag=lobbyprop]

@@ -77,7 +77,7 @@ scoreboard players remove @a[scores={wrongWayBuffer=1..}] wrongWayBuffer 1
 execute if entity @s[tag=halftick,scores={gameState=7}] run function sprint_racer:game_logic/7/gl7_main_echo
 
 #keep spectators from flying away
-execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s unless entity @e[tag=activator,type=marker,distance=..200,scores={nodeState=1..}] run function sprint_racer:spectators_keep_in_bounds
+execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s positioned ~-200 -500 ~-200 unless entity @e[tag=activator,type=marker,dx=400,dy=1000000,dz=400,scores={nodeState=1..}] at @s run function sprint_racer:spectators_keep_in_bounds
 
 
 #reset

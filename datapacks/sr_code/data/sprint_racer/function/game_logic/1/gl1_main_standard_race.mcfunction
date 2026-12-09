@@ -81,7 +81,7 @@ execute if score #anvilLeadCheck value matches ..0 run function sprint_racer:gam
 execute if entity @s[tag=halftick,scores={gameState=1}] run function sprint_racer:game_logic/1/gl1_main_standard_race_echo
 
 #keep spectators from flying away
-execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s unless entity @e[tag=activator,type=marker,distance=..200,scores={nodeState=1..}] run function sprint_racer:spectators_keep_in_bounds
+execute if entity @s[scores={gameTime=100..}] as @a[gamemode=spectator] at @s positioned ~-200 -500 ~-200 unless entity @e[tag=activator,type=marker,dx=400,dy=1000000,dz=400,scores={nodeState=1..}] at @s run function sprint_racer:spectators_keep_in_bounds
 
 #reset
 scoreboard players remove @a[scores={resetCooldown=1..}] resetCooldown 1
