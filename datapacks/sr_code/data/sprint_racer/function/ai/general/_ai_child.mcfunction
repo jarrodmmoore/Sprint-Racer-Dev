@@ -99,6 +99,7 @@ execute if entity @s[scores={aiActICooldown=..1}] run function sprint_racer:ai/g
 
 #are we stuck? do something!
 tag @s[tag=inWater,scores={aiStuckTime=5..}] add aiswimup
+execute if entity @s[tag=inWater] rotated ~ 0 unless block ^ ^ ^.8 #sprint_racer:ai_not_solid if block ^ ^2 ^.8 #sprint_racer:ai_not_solid run tag @s add aiswimup
 execute if entity @s[tag=!inWater,nbt={OnGround:1b},scores={aiStuckTime=6..30}] run tag @e[limit=1,tag=currentMaster,x=1548,y=155,z=406,distance=..1,type=armor_stand] add aijump
 execute if entity @s[tag=inWater,tag=aiswimup] at @s run function sprint_racer:ai/general/swim_up
 #execute if entity @s[tag=inWater,scores={aiStuckTime=29}] run function sprint_racer:ai/general/behaviors/follow_breadcrumb/battle_get_unstuck
